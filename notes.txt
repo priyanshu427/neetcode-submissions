@@ -1,2 +1,4 @@
  hash table the search is O(1) as it uses a hash function to converts a key into a number/index and stores the value at that location. when needed to search for a value using a key we simply get the index of the stored key-value pair and then retrieve the key-value pair from that index.
  deque is a double linked list  under the hood that can do O(1) pop and append while a python list is a dynamic array with a O(n) pop/append and a O(1) search by index.
+listnode class in neetcode is a box in memory and a linked list is just a bunch of these boxes pointing to one another in memory. listnode obj has 2 compartments .val which stores value like 1 and .next which stores a reference (memory address) pointing to the next ListNode box in the chain (or None if it is the last box).
+a listnode head is itself a memory address block and head.next stores the memory address of the next listnode in the chain.
