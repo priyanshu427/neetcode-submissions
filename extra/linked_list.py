@@ -41,3 +41,10 @@ head = build_linked_list([1, 2, 3, 4])
 print_linked_list(head)
 reversed_head = reverse_linked_list(head)
 print_linked_list(reversed_head)
+
+# doubly linked list
+# class Node:
+# def __init__(self, val=0):
+#     self.val = val
+#     self.prev = None
+#     self.next = None
